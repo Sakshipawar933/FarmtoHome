@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "521236038152",
+    "project_id": "farmtohome-fb600",
+    "storage_bucket": "farmtohome-fb600.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:521236038152:android:651aad53ed43f97d7d07bd",
+        "android_client_info": {
+          "package_name": "com.example.farmtohome"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoKCe2PEQeGjkDNt7ZZsMEmqUAoU1bbMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:521236038152:android:35acbe9a9934c4ab7d07bd",
+        "android_client_info": {
+          "package_name": "com.example.farmtohome"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoKCe2PEQeGjkDNt7ZZsMEmqUAoU1bbMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="12dp"
+    android:background="#FFFFFF"
+    android:elevation="4dp"
+    android:orientation="horizontal"
+    android:padding="10dp">
+
+    <!-- PRODUCT IMAGE -->
+    <ImageView
+        android:id="@+id/productImage"
+        android:layout_width="112dp"
+        android:layout_height="125dp"
+        android:layout_gravity="center_vertical"
+        android:scaleType="centerCrop"
+        android:src="@mipmap/ic_launcher" />
+
+    <!-- PRODUCT DETAILS -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="10dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/productName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tomato"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#000000"/>
+
+        <TextView
+            android:id="@+id/productPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="₹40"
+            android:textColor="#2E7D32"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/productQuantity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5 kg"
+            android:textSize="14sp"
+            android:layout_marginTop="3dp"/>
+
+        <TextView
+            android:id="@+id/txtRatingSummary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⭐ 4.5 (12 Reviews)"
+            android:textSize="13sp"
+            android:textColor="#444444"
+            android:layout_marginTop="4dp"/>
+
+    </LinearLayout>
+
+    <!-- RIGHT SIDE -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="top|end"
+        android:paddingTop="2dp">
+
+        <!-- CART ICON TOP RIGHT -->
+        <ImageView
+            android:id="@+id/addCartIcon"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/outline_add_shopping_cart_24"
+            android:padding="3dp"
+            android:layout_gravity="end"
+            android:visibility="gone"
+            app:tint="#2E7D32"/>
+
+        <ImageView
+            android:id="@+id/deleteIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@android:drawable/ic_menu_delete"
+            android:visibility="gone"
+            android:layout_gravity="end"
+            android:layout_margin="8dp"/>
+
+        <!-- BUTTONS -->
+        <Button
+            android:id="@+id/buyNowBtn"
+            android:layout_width="110dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#43A047"
+            android:text="Buy Now"
+            android:textColor="#FFFFFF" />
+
+        <Button
+            android:id="@+id/viewReviewsBtn"
+            android:layout_width="110dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="6dp"
+            android:backgroundTint="#DC6330"
+            android:text="Reviews"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+</LinearLayout>
